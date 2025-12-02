@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="HighScoreBL/HighScoreBL.csproj" />
+  <Project Path="HighScoreConsole/HighScoreConsole.csproj" />
+  <Project Path="HighScoreDAL/HighScoreDAL.csproj" />
+  <Project Path="HighScoreModels/HighScoreModels.csproj" />
+  <Project Path="HighScoreWinForm/HighScoreWinForm.csproj" />
+</Solution>
